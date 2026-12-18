@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.log
+*.dll
+*.pdb
+*.zip
+*.settings
+KeyPulse.json

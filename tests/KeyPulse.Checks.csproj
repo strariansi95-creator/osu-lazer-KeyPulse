@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <NuGetAudit>false</NuGetAudit>
+    <LazerDir Condition="'$(LazerDir)' == ''">$(USERPROFILE)\AppData\Local\osulazer\current</LazerDir>
+    <UseAppHost>false</UseAppHost>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\KeyPulse.csproj" Private="false"/>
+    <Reference Include="$(LazerDir)\osu.Framework.dll;$(LazerDir)\osu.Game.dll;$(LazerDir)\osu.Game.Rulesets.Mania.dll;$(LazerDir)\osu.Game.Rulesets.Osu.dll;$(LazerDir)\osuTK.dll;$(LazerDir)\Realm.dll;$(LazerDir)\Newtonsoft.Json.dll;$(LazerDir)\osu.Game.Resources.dll" Private="false"/>
+  </ItemGroup>
+</Project>

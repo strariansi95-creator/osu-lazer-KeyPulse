@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>osu.Game.Rulesets.KeyPulse</AssemblyName>
+    <RootNamespace>osu.Game.Rulesets.KeyPulse</RootNamespace>
+    <Version>1.0.0</Version>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DebugType>none</DebugType>
+    <NuGetAudit>false</NuGetAudit>
+    <LazerDir Condition="'$(LazerDir)' == ''">$(USERPROFILE)\AppData\Local\osulazer\current</LazerDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src\*.cs" />
+    <Reference Include="$(LazerDir)\osu.Framework.dll;$(LazerDir)\osu.Game.dll;$(LazerDir)\osu.Game.Rulesets.Mania.dll;$(LazerDir)\osuTK.dll;$(LazerDir)\Realm.dll;$(LazerDir)\Newtonsoft.Json.dll;$(LazerDir)\osu.Game.Resources.dll" Private="false" />
+    <InternalsVisibleTo Include="KeyPulse.Checks" />
+  </ItemGroup>
+</Project>
